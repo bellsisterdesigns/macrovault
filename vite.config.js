@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/macrovault/',
+  base: './',
   appType: 'spa',
   preview: {
     host: '127.0.0.1',

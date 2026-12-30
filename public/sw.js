@@ -1,4 +1,4 @@
-const CACHE = 'macrovault-shell-v1';
+const CACHE = 'macrovault-shell-v2';
 const SHELL = [
   './',
   './index.html',
