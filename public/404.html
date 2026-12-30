@@ -6,7 +6,8 @@
     <script>
       const path = window.location.pathname + window.location.search + window.location.hash;
       sessionStorage.setItem('macrovault-redirect', path);
-      window.location.replace('/macrovault/');
+      const base = window.location.pathname.indexOf('/macrovault/') === 0 ? '/macrovault/' : './';
+      window.location.replace(base);
     </script>
   </head>
   <body>

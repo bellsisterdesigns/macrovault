@@ -21,14 +21,14 @@ npm install
 npm run dev
 ```
 
-The app is served under the GitHub Pages subpath:
+The production build uses relative asset paths, so it works at the site root and under `/macrovault/`:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-Then open `http://127.0.0.1:4173/macrovault/`.
+Then open `http://127.0.0.1:4173/`.
 
 ## GitHub Pages
 
